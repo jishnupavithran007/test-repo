@@ -1,0 +1,270 @@
+guid: e653ebcf-52fc-430b-8a29-b064a8fc6f29
+liveboard:
+  name: AYush test
+  visualizations:
+  - id: Viz_1
+    answer:
+      name: Form2
+      tables:
+      - id: Parameters WS
+        name: Parameters WS
+        fqn: 540c4503-5bc7-4727-897b-f7f4d78dd2ff
+      formulas:
+      - id: formula_Form2
+        name: Form2
+        expr: "if ( [Integer List Param] = 1 ) then [Tax] else [Line Number] "
+        properties:
+          column_type: ATTRIBUTE
+        was_auto_generated: false
+      search_query: "[formula_Form2]"
+      answer_columns:
+      - name: Form2
+      table:
+        table_columns:
+        - column_id: Form2
+          headline_aggregation: COUNT_DISTINCT
+        ordered_column_ids:
+        - Form2
+        client_state: ""
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Form2
+        axis_configs:
+        - "y":
+          - Form2
+        client_state: ""
+      display_mode: TABLE_MODE
+    viz_guid: 25bf4c1b-bb02-4edf-b8aa-344e01089c24
+  - id: Viz_2
+    answer:
+      name: Total asassa
+      tables:
+      - id: Parameters WS
+        name: Parameters WS
+        fqn: 540c4503-5bc7-4727-897b-f7f4d78dd2ff
+      formulas:
+      - id: formula_asassa
+        name: asassa
+        expr: "if ( [Ans param] ) then [Tax] * [Integer Range Param] else [Tax]"
+        was_auto_generated: false
+      search_query: "[formula_asassa]"
+      answer_columns:
+      - name: Total asassa
+      table:
+        table_columns:
+        - column_id: Total asassa
+          headline_aggregation: TABLE_AGGR
+        ordered_column_ids:
+        - Total asassa
+        client_state: ""
+        client_state_v2: "{}"
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Total asassa
+        axis_configs:
+        - "y":
+          - Total asassa
+        client_state: ""
+        client_state_v2: "{}"
+      display_mode: CHART_MODE
+      parameters:
+      - id: 123e0f8d-7909-4e9b-80fc-6e38312a2b5b
+        name: Ans param
+        data_type: BOOL
+        default_value: "true"
+        list_config:
+          list_choice:
+          - value: "true"
+            display_name: "TRUE"
+          - value: "false"
+            display_name: "FALSE"
+        description: ""
+    viz_guid: 4501deb9-b892-4dab-b6ad-0a08702f51de
+  - id: Viz_3
+    answer:
+      name: Form1
+      tables:
+      - id: Parameters Model
+        name: Parameters Model
+        fqn: 3c020c5e-1c44-4ceb-a2d6-23ba1c53a3f4
+      formulas:
+      - id: formula_Form1
+        name: Form1
+        expr: "if ( [Integer Param] = 1 ) then [Color] else [Brand1] "
+        was_auto_generated: false
+      search_query: "[formula_Form1]"
+      answer_columns:
+      - name: Form1
+      table:
+        table_columns:
+        - column_id: Form1
+          headline_aggregation: COUNT_DISTINCT
+        ordered_column_ids:
+        - Form1
+        client_state: ""
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Form1
+        axis_configs:
+        - "y":
+          - Form1
+        client_state: ""
+      display_mode: TABLE_MODE
+    viz_guid: 889934bc-aa42-4468-a90c-e2b828332141
+  - id: Viz_4
+    answer:
+      name: Total Date form
+      tables:
+      - id: Parameters Model
+        name: Parameters Model
+        fqn: 3c020c5e-1c44-4ceb-a2d6-23ba1c53a3f4
+      formulas:
+      - id: formula_Date form
+        name: Date form
+        expr: "if ( [Date List Param] = [Date Param] ) then [Revenue] else 1000 * [Revenue]"
+        was_auto_generated: false
+      search_query: "[formula_Date form]"
+      answer_columns:
+      - name: Total Date form
+      table:
+        table_columns:
+        - column_id: Total Date form
+          headline_aggregation: TABLE_AGGR
+        ordered_column_ids:
+        - Total Date form
+        client_state: ""
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Total Date form
+        axis_configs:
+        - "y":
+          - Total Date form
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 4e1a0f17-6667-4cf9-a920-0e43fd3d46d7
+  groups:
+  - id: Group_1
+    name: Group 1
+    visualizations:
+    - Viz_3
+    - Viz_1
+    group_guid: f3644d3b-fa22-470f-aacc-fe2b7ec0ca82
+    filters:
+    - column:
+      - Parameters Model::Color
+      - Parameters WS::Color
+      is_mandatory: false
+      is_single_value: false
+      display_name: ""
+    parameter_overrides:
+    - key: 96a2f556-1d27-446d-9db4-1fa915b04646
+      value:
+        name: Parameters Model::Integer Param
+        override_value: "1"
+        secondary_parameter:
+        - Parameters WS::Integer List Param
+    ordered_chips:
+    - name: Parameters Model::Color
+      type: FILTER
+    - name: Parameters Model::Integer Param
+      type: PARAMETER
+  - id: Group_2
+    name: Group 2
+    visualizations:
+    - Viz_2
+    - Viz_4
+    group_guid: 15d9dd06-864b-4e61-bc6e-19706d5ba2e7
+    parameter_overrides:
+    - key: 0bac2281-6f8d-4236-a879-2c6a302e5e6f
+      value:
+        name: Parameters Model::Date Param
+        override_value: 10/16/2022
+    ordered_chips:
+    - name: Parameters Model::Date Param
+      type: PARAMETER
+  filters:
+  - column:
+    - Parameters Model::Line Number
+    - Parameters WS::Line Number
+    is_mandatory: false
+    is_single_value: false
+    display_name: ""
+  layout:
+    tabs:
+    - name: T1
+      description: ""
+      tiles:
+      - visualization_id: Group_1
+        x: 0
+        "y": 0
+        height: 15
+        width: 12
+      id: e0c8a5de-c3e2-4275-894a-2607c8983ba2
+      group_layouts:
+      - id: Group_1
+        tiles:
+        - visualization_id: Viz_3
+          x: 0
+          "y": 0
+          height: 8
+          width: 12
+        - visualization_id: Viz_1
+          x: 0
+          "y": 8
+          height: 8
+          width: 12
+      filters:
+      - column:
+        - Parameters Model::Part Name
+        - Parameters WS::Part Name
+        is_mandatory: false
+        is_single_value: false
+        display_name: ""
+      ordered_chips:
+      - name: Parameters Model::Part Name
+        type: FILTER
+    - name: T2
+      description: ""
+      tiles:
+      - visualization_id: Group_2
+        x: 0
+        "y": 0
+        height: 3
+        width: 6
+      id: 65663a4a-b67b-431d-925d-9229471b5dab
+      group_layouts:
+      - id: Group_2
+        tiles:
+        - visualization_id: Viz_2
+          x: 0
+          "y": 0
+          height: 4
+          width: 6
+        - visualization_id: Viz_4
+          x: 6
+          "y": 0
+          height: 4
+          width: 6
+  ordered_chips:
+  - name: Parameters Model::Line Number
+    type: FILTER
+  style:
+    style_properties:
+    - name: lb_border_type
+      value: CURVED
+    - name: lb_brand_color
+      value: LBC_A
+    - name: hide_group_title
+      value: "false"
+    - name: hide_group_description
+      value: "true"
+    - name: hide_group_tile_description
+      value: "false"
+    - name: hide_tile_description
+      value: "false"
+    - name: kpi_hero_font_size
+      value: M
