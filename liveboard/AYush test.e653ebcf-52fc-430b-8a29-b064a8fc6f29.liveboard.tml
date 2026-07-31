@@ -269,49 +269,6 @@ liveboard:
     type: FILTER
   - name: Parameters Model::Date List Param
     type: PARAMETER
-  views:
-  - view_guid: 530235cc-f7bd-4dc4-8b57-a15073d6b998
-    name: V1
-    view_filters:
-    - column:
-      - Parameters Model::Part Name
-      oper: in
-      values:
-      - almond beige
-      - almond blue
-      applicability:
-        level: TAB
-        target_id: e0c8a5de-c3e2-4275-894a-2607c8983ba2
-    - column:
-      - Parameters Model::Color
-      oper: =
-      applicability:
-        level: GROUP
-        target_id: Group_1
-    - column:
-      - Parameters Model::Line Number
-      oper: =
-      applicability:
-        level: LIVEBOARD
-    is_public: false
-    view_parameters:
-    - name: Parameters Model::Date List Param
-      id: d3085bcf-f0df-4eb3-85a6-3758cb8a3137
-      override_value: 05/30/2022
-      applicability:
-        level: LIVEBOARD
-    - name: Parameters Model::Integer Param
-      id: 96a2f556-1d27-446d-9db4-1fa915b04646
-      override_value: "1"
-      applicability:
-        level: GROUP
-        target_id: Group_1
-    - name: Parameters Model::Date Param
-      id: 0bac2281-6f8d-4236-a879-2c6a302e5e6f
-      override_value: 10/16/2022
-      applicability:
-        level: GROUP
-        target_id: Group_2
   style:
     style_properties:
     - name: lb_border_type
