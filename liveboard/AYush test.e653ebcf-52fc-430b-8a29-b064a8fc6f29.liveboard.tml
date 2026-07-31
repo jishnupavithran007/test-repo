@@ -12,7 +12,7 @@ liveboard:
       formulas:
       - id: formula_Form2
         name: Form2
-        expr: "if ( [Integer List Param] = 1 ) then [Tax] else [Line Number] "
+        expr: "if ( [Integer List Param] = 1 ) then [Tax] else [Line Number]"
         properties:
           column_type: ATTRIBUTE
         was_auto_generated: false
@@ -26,6 +26,7 @@ liveboard:
         ordered_column_ids:
         - Form2
         client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Form2\",\"columnProperty\": {}}]}"
       chart:
         type: KPI
         chart_columns:
@@ -34,6 +35,7 @@ liveboard:
         - "y":
           - Form2
         client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Form2\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"71e3b93a-f149-4c2d-8061-8422d1ca35dd\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Form2\"],\"isOpposite\": false}},{\"id\": \"b232eb97-9fb1-44ab-b9fd-437d3214d15b\",\"properties\": {\"axisType\": \"X\"}}]}"
       display_mode: TABLE_MODE
     viz_guid: 25bf4c1b-bb02-4edf-b8aa-344e01089c24
   - id: Viz_2
@@ -58,7 +60,7 @@ liveboard:
         ordered_column_ids:
         - Total asassa
         client_state: ""
-        client_state_v2: "{}"
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Total asassa\",\"columnProperty\": {}}]}"
       chart:
         type: KPI
         chart_columns:
@@ -67,10 +69,10 @@ liveboard:
         - "y":
           - Total asassa
         client_state: ""
-        client_state_v2: "{}"
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Total asassa\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"003e71e3-ddbc-4be5-8c82-e7f6a138a07f\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total asassa\"],\"isOpposite\": false}},{\"id\": \"40558e94-b037-49e9-be53-3a388849306b\",\"properties\": {\"axisType\": \"X\"}}]}"
       display_mode: CHART_MODE
       parameters:
-      - id: 123e0f8d-7909-4e9b-80fc-6e38312a2b5b
+      - id: 466fc96f-7a21-4e66-bdc0-fcd03193baff
         name: Ans param
         data_type: BOOL
         default_value: "true"
@@ -92,7 +94,7 @@ liveboard:
       formulas:
       - id: formula_Form1
         name: Form1
-        expr: "if ( [Integer Param] = 1 ) then [Color] else [Brand1] "
+        expr: "if ( [Integer Param] = 1 ) then [Color] else [Brand1]"
         was_auto_generated: false
       search_query: "[formula_Form1]"
       answer_columns:
@@ -104,6 +106,7 @@ liveboard:
         ordered_column_ids:
         - Form1
         client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Form1\",\"columnProperty\": {}}]}"
       chart:
         type: KPI
         chart_columns:
@@ -112,6 +115,7 @@ liveboard:
         - "y":
           - Form1
         client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Form1\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"110e34d3-3064-4bdc-9395-c9e3cf2f54dd\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Form1\"],\"isOpposite\": false}},{\"id\": \"2a864c8c-1dd6-4aec-b1a6-31d261a0361d\",\"properties\": {\"axisType\": \"X\"}}]}"
       display_mode: TABLE_MODE
     viz_guid: 889934bc-aa42-4468-a90c-e2b828332141
   - id: Viz_4
@@ -136,6 +140,7 @@ liveboard:
         ordered_column_ids:
         - Total Date form
         client_state: ""
+        client_state_v2: "{\"tableVizPropVersion\": \"V1\",\"columnProperties\": [{\"columnId\": \"Total Date form\",\"columnProperty\": {}}]}"
       chart:
         type: KPI
         chart_columns:
@@ -144,6 +149,7 @@ liveboard:
         - "y":
           - Total Date form
         client_state: ""
+        client_state_v2: "{\"version\": \"V4DOT2\",\"chartProperties\": {\"gridLines\": {},\"responsiveLayoutPreference\": \"USER_PREFERRED_ON\",\"chartSpecific\": {\"dataFieldArea\": \"column\"}},\"columnProperties\": [{\"columnId\": \"Total Date form\",\"columnProperty\": {}}],\"axisProperties\": [{\"id\": \"e58b22f4-d85b-490c-8cb9-2a446ae51869\",\"properties\": {\"axisType\": \"Y\",\"linkedColumns\": [\"Total Date form\"],\"isOpposite\": false}},{\"id\": \"89e5a354-b35b-41af-8b0b-ef565c0a4318\",\"properties\": {\"axisType\": \"X\"}}]}"
       display_mode: CHART_MODE
     viz_guid: 4e1a0f17-6667-4cf9-a920-0e43fd3d46d7
   groups:
@@ -221,6 +227,10 @@ liveboard:
       - column:
         - Parameters Model::Part Name
         - Parameters WS::Part Name
+        oper: in
+        values:
+        - almond beige
+        - almond blue
         is_mandatory: false
         is_single_value: false
         display_name: ""
@@ -266,39 +276,42 @@ liveboard:
     - column:
       - Parameters Model::Part Name
       oper: in
+      values:
+      - almond beige
+      - almond blue
       applicability:
         level: TAB
         target_id: e0c8a5de-c3e2-4275-894a-2607c8983ba2
     - column:
       - Parameters Model::Color
-      oper: in
+      oper: =
       applicability:
         level: GROUP
         target_id: Group_1
     - column:
       - Parameters Model::Line Number
-      oper: in
+      oper: =
       applicability:
         level: LIVEBOARD
     is_public: false
     view_parameters:
-    - name: ""
+    - name: Parameters Model::Date List Param
+      id: d3085bcf-f0df-4eb3-85a6-3758cb8a3137
+      override_value: 05/30/2022
+      applicability:
+        level: LIVEBOARD
+    - name: Parameters Model::Integer Param
       id: 96a2f556-1d27-446d-9db4-1fa915b04646
-      override_value: "5"
+      override_value: "1"
       applicability:
         level: GROUP
         target_id: Group_1
-    - name: ""
+    - name: Parameters Model::Date Param
       id: 0bac2281-6f8d-4236-a879-2c6a302e5e6f
       override_value: 10/16/2022
       applicability:
         level: GROUP
         target_id: Group_2
-    - name: ""
-      id: d3085bcf-f0df-4eb3-85a6-3758cb8a3137
-      override_value: 05/30/2022
-      applicability:
-        level: LIVEBOARD
   style:
     style_properties:
     - name: lb_border_type
