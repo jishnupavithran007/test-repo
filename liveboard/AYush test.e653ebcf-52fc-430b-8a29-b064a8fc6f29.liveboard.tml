@@ -249,9 +249,16 @@ liveboard:
           "y": 0
           height: 4
           width: 6
+  parameter_overrides:
+  - key: d3085bcf-f0df-4eb3-85a6-3758cb8a3137
+    value:
+      name: Parameters Model::Date List Param
+      override_value: 01/01/2022
   ordered_chips:
   - name: Parameters Model::Line Number
     type: FILTER
+  - name: Parameters Model::Date List Param
+    type: PARAMETER
   style:
     style_properties:
     - name: lb_border_type
