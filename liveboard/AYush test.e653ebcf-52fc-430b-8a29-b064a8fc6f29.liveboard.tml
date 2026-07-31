@@ -253,7 +253,7 @@ liveboard:
   - key: d3085bcf-f0df-4eb3-85a6-3758cb8a3137
     value:
       name: Parameters Model::Date List Param
-      override_value: 01/01/2022
+      override_value: 05/30/2022
   ordered_chips:
   - name: Parameters Model::Line Number
     type: FILTER
