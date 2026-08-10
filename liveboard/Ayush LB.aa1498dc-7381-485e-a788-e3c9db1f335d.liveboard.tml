@@ -1,0 +1,133 @@
+guid: aa1498dc-7381-485e-a788-e3c9db1f335d
+liveboard:
+  name: Ayush LB
+  visualizations:
+  - id: Viz_1
+    answer:
+      name: Date
+      tables:
+      - id: Date model
+        name: Date model
+        fqn: 6bc7d964-3437-44ba-908d-446b1bca27ac
+      search_query: "[Date]"
+      answer_columns:
+      - name: Date
+      table:
+        table_columns:
+        - column_id: Date
+          headline_aggregation: COUNT_DISTINCT
+        ordered_column_ids:
+        - Date
+        client_state: ""
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Date
+        axis_configs:
+        - "y":
+          - Date
+        client_state: ""
+      display_mode: TABLE_MODE
+    viz_guid: aee9d041-cbfa-415f-9104-417b15a62e94
+  - id: Viz_2
+    answer:
+      name: Date
+      tables:
+      - id: Date model
+        name: Date model
+        fqn: 6bc7d964-3437-44ba-908d-446b1bca27ac
+      search_query: "[Date]"
+      answer_columns:
+      - name: Date
+      table:
+        table_columns:
+        - column_id: Date
+          headline_aggregation: COUNT_DISTINCT
+        ordered_column_ids:
+        - Date
+        client_state: ""
+      chart:
+        type: KPI
+        chart_columns:
+        - column_id: Date
+        axis_configs:
+        - "y":
+          - Date
+        client_state: ""
+      display_mode: TABLE_MODE
+    viz_guid: 021e2547-c1d0-4b1b-9748-6b9a48b8d336
+  groups:
+  - id: Group_1
+    name: Group 1
+    visualizations:
+    - Viz_1
+    - Viz_2
+    group_guid: e8d41cb2-bdec-4d63-851e-c45ead3c4949
+  layout:
+    tabs:
+    - name: E2
+      description: ""
+      tiles:
+      - visualization_id: Group_1
+        x: 0
+        "y": 0
+        height: 15
+        width: 12
+      id: 7b96dad5-dbf7-4268-98c1-5c6f17029faa
+      group_layouts:
+      - id: Group_1
+        tiles:
+        - visualization_id: Viz_2
+          x: 0
+          "y": 8
+          height: 8
+          width: 12
+        - visualization_id: Viz_1
+          x: 0
+          "y": 0
+          height: 8
+          width: 12
+      filters:
+      - column:
+        - Datekey
+        is_mandatory: false
+        date_filter:
+          type: TOMORROW
+          oper: =
+        display_name: ""
+      ordered_chips:
+      - name: Datekey
+        type: FILTER
+    - name: "22"
+      description: ""
+      id: 9a01d0fe-9511-4ea7-b7ba-b8dd8ea39707
+  views:
+  - view_guid: 7688e056-daa8-490f-a030-9c2aa7c79f79
+    name: V1
+    view_filters:
+    - column:
+      - Datekey
+      date_filter:
+        type: THIS_PERIOD
+        oper: =
+        date_period: MONTH
+      applicability:
+        level: TAB
+        target_id: 7b96dad5-dbf7-4268-98c1-5c6f17029faa
+    is_public: false
+  style:
+    style_properties:
+    - name: lb_border_type
+      value: CURVED
+    - name: lb_brand_color
+      value: LBC_A
+    - name: hide_group_title
+      value: "false"
+    - name: hide_group_description
+      value: "true"
+    - name: hide_group_tile_description
+      value: "false"
+    - name: hide_tile_description
+      value: "false"
+    - name: kpi_hero_font_size
+      value: M
