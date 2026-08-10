@@ -63,6 +63,12 @@ liveboard:
     - Viz_1
     - Viz_2
     group_guid: e8d41cb2-bdec-4d63-851e-c45ead3c4949
+  filters:
+  - column:
+    - Date
+    is_mandatory: false
+    is_single_value: false
+    display_name: ""
   layout:
     tabs:
     - name: E2
@@ -77,14 +83,14 @@ liveboard:
       group_layouts:
       - id: Group_1
         tiles:
-        - visualization_id: Viz_2
-          x: 0
-          "y": 8
-          height: 8
-          width: 12
         - visualization_id: Viz_1
           x: 0
           "y": 0
+          height: 8
+          width: 12
+        - visualization_id: Viz_2
+          x: 0
+          "y": 8
           height: 8
           width: 12
       filters:
@@ -101,10 +107,18 @@ liveboard:
     - name: "22"
       description: ""
       id: 9a01d0fe-9511-4ea7-b7ba-b8dd8ea39707
+  ordered_chips:
+  - name: Date
+    type: FILTER
   views:
   - view_guid: 7688e056-daa8-490f-a030-9c2aa7c79f79
     name: V1
     view_filters:
+    - column:
+      - Date
+      oper: in
+      applicability:
+        level: LIVEBOARD
     - column:
       - Datekey
       date_filter:
