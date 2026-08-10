@@ -67,6 +67,12 @@ liveboard:
     - Viz_1
     - Viz_2
     group_guid: e8d41cb2-bdec-4d63-851e-c45ead3c4949
+  filters:
+  - column:
+    - Datekey
+    is_mandatory: false
+    is_single_value: false
+    display_name: ""
   layout:
     tabs:
     - name: E2
@@ -91,20 +97,12 @@ liveboard:
           "y": 0
           height: 8
           width: 12
-      filters:
-      - column:
-        - Datekey
-        is_mandatory: false
-        date_filter:
-          type: TOMORROW
-          oper: =
-        display_name: ""
-      ordered_chips:
-      - name: Datekey
-        type: FILTER
     - name: "22"
       description: ""
       id: 9a01d0fe-9511-4ea7-b7ba-b8dd8ea39707
+  ordered_chips:
+  - name: Datekey
+    type: FILTER
   views:
   - view_guid: 7688e056-daa8-490f-a030-9c2aa7c79f79
     name: V1
@@ -112,12 +110,10 @@ liveboard:
     - column:
       - Datekey
       date_filter:
-        type: THIS_PERIOD
+        type: EXACT_DATE
         oper: =
-        date_period: MONTH
       applicability:
-        level: TAB
-        target_id: 7b96dad5-dbf7-4268-98c1-5c6f17029faa
+        level: LIVEBOARD
     is_public: false
   style:
     style_properties:
