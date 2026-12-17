@@ -1,0 +1,2470 @@
+guid: 8e19fdf4-934f-4687-a0fb-8206602b380d
+liveboard:
+  name: "SCAL-357504 R3-shape clone (72 tiles, 12 tabs)"
+  visualizations:
+  - id: Viz_1
+    answer:
+      name: "BUBBLE Revenue by Customer Region (1, R3 BUBBLE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Customer Region] [Order Priority]"
+      answer_columns:
+      - name: Customer Region
+      - name: Order Priority
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Customer Region
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Order Priority
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer Region
+        - Order Priority
+        - Total Revenue
+        client_state: ""
+      chart:
+        type: BUBBLE
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 280b5794-34ec-4b5c-884f-52ef43e7ee18
+  - id: Viz_2
+    answer:
+      name: "PIVOT_TABLE Quantity by Customer Nation (2, R3 PIVOT_TABLE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Customer Nation] [Market Segment]"
+      answer_columns:
+      - name: Customer Nation
+      - name: Market Segment
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Customer Nation
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Market Segment
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer Nation
+        - Market Segment
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: PIVOT_TABLE
+        client_state: ""
+      display_mode: TABLE_MODE
+    viz_guid: 7430030e-980e-400d-8f70-6081e5dd63f0
+  - id: Viz_3
+    answer:
+      name: "COLUMN Discount by Ship Mode (3, R3 CANDLESTICK)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Ship Mode]"
+      answer_columns:
+      - name: Ship Mode
+      - name: Total Discount
+      table:
+        table_columns:
+        - column_id: Ship Mode
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Ship Mode
+        - Total Discount
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: a7b51376-b823-4f49-8949-9c2486417788
+  - id: Viz_4
+    answer:
+      name: "COLUMN Extended Price by Order Priority (4, R3 COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Order Priority]"
+      answer_columns:
+      - name: Order Priority
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Order Priority
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Order Priority
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 09b33e34-3d4d-4889-8d4c-0f81e42747e9
+  - id: Viz_5
+    answer:
+      name: "LINE Revenue by Market Segment (5, R3 ADVANCED_LINE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Quantity] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Quantity
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Revenue
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: LINE
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: c4e7e352-acc1-4056-bd39-ce1fcc65045b
+  - id: Viz_6
+    answer:
+      name: "COLUMN Quantity by Customer City (6, R3 GEO_BUBBLE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Customer City]"
+      answer_columns:
+      - name: Customer City
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Customer City
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer City
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 522403fe-25e9-424e-bb8b-d2e6cd0a6f27
+  - id: Viz_7
+    answer:
+      name: "SCATTER Discount by Ship Priority (7, R3 SCATTER)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Ship Priority] [Month]"
+      answer_columns:
+      - name: Month
+      - name: Ship Priority
+      - name: Total Discount
+      table:
+        table_columns:
+        - column_id: Month
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Ship Priority
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Ship Priority
+        - Month
+        - Total Discount
+        client_state: ""
+      chart:
+        type: SCATTER
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: ef7cc1b0-2a31-4a47-b848-38f87d96903a
+  - id: Viz_8
+    answer:
+      name: "COLUMN Extended Price by Selling Season (8, R3 NOTE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Selling Season]"
+      answer_columns:
+      - name: Selling Season
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Selling Season
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Selling Season
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 637dc455-5eb2-4ebc-b264-981ca5772358
+  - id: Viz_9
+    answer:
+      name: "STACKED_AREA Revenue by Year (9, R3 ADVANCED_STACKED_AREA)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Quantity] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Quantity
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Revenue
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: STACKED_AREA
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 81059c57-0d02-4569-8d78-19761dffbe8c
+  - id: Viz_10
+    answer:
+      name: "COLUMN Quantity by Month (10, R3 COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Month]"
+      answer_columns:
+      - name: Month
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Month
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 56db11a0-85b0-4942-bd7f-eb486aa1bf43
+  - id: Viz_11
+    answer:
+      name: "BUBBLE Discount by Customer Region (11, R3 ADVANCED_BUBBLE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Customer Region] [Order Priority]"
+      answer_columns:
+      - name: Customer Region
+      - name: Order Priority
+      - name: Total Discount
+      table:
+        table_columns:
+        - column_id: Customer Region
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Order Priority
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer Region
+        - Order Priority
+        - Total Discount
+        client_state: ""
+      chart:
+        type: BUBBLE
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: edc0728b-3db4-43aa-9349-8b45a43e6f16
+  - id: Viz_12
+    answer:
+      name: "LINE Extended Price by Customer Nation (12, R3 KPI)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Revenue] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Extended Price
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Extended Price
+        - Total Revenue
+        client_state: ""
+      chart:
+        type: LINE
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 4e4d3dc4-8a36-4310-925d-ada549a4821f
+  - id: Viz_13
+    answer:
+      name: "BAR Revenue by Ship Mode (13, R3 BAR)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Ship Mode]"
+      answer_columns:
+      - name: Ship Mode
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Ship Mode
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Ship Mode
+        - Total Revenue
+        client_state: ""
+      chart:
+        type: BAR
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 1567a923-6031-4bce-a21e-0d0471f4ea3a
+  - id: Viz_14
+    answer:
+      name: "SANKEY Quantity by Order Priority (14, R3 SANKEY)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Order Priority] [Ship Priority]"
+      answer_columns:
+      - name: Order Priority
+      - name: Ship Priority
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Order Priority
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Ship Priority
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Order Priority
+        - Ship Priority
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: SANKEY
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: bdd99d1b-b4cc-41b4-a5e6-fdafef04a348
+  - id: Viz_15
+    answer:
+      name: "LINE Discount by Market Segment (15, R3 KPI)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Extended Price] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Discount
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Discount
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: LINE
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 1fd42539-de79-463d-ab6d-526c543c1312
+  - id: Viz_16
+    answer:
+      name: "STACKED_BAR Extended Price by Customer City (16, R3 STACKED_BAR)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Customer City] [Year]"
+      answer_columns:
+      - name: Customer City
+      - name: Total Extended Price
+      - name: Year
+      table:
+        table_columns:
+        - column_id: Customer City
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        - column_id: Year
+          headline_aggregation: COUNT_DISTINCT
+        ordered_column_ids:
+        - Customer City
+        - Year
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: STACKED_BAR
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: e4f329d2-a97e-4f1b-adfe-d6208bbe4276
+  - id: Viz_17
+    answer:
+      name: "WATERFALL Revenue by Ship Priority (17, R3 ADVANCED_WATERFALL)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Ship Priority]"
+      answer_columns:
+      - name: Ship Priority
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Ship Priority
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Ship Priority
+        - Total Revenue
+        client_state: ""
+      chart:
+        type: WATERFALL
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: bdf12736-fe6b-47a0-b475-a214403fe642
+  - id: Viz_18
+    answer:
+      name: "BAR Quantity by Selling Season (18, R3 BAR)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Selling Season]"
+      answer_columns:
+      - name: Selling Season
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Selling Season
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Selling Season
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: BAR
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 11859f62-f1a0-4c20-b734-a7791d0a5628
+  - id: Viz_19
+    answer:
+      name: "PARETO Discount by Year (19, R3 PARETO)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Year]"
+      answer_columns:
+      - name: Total Discount
+      - name: Year
+      table:
+        table_columns:
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        - column_id: Year
+          headline_aggregation: COUNT_DISTINCT
+        ordered_column_ids:
+        - Year
+        - Total Discount
+        client_state: ""
+      chart:
+        type: PARETO
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: f232f5c4-ef6c-4a24-b391-dc78c3e7f69b
+  - id: Viz_20
+    answer:
+      name: "COLUMN Extended Price by Month (20, R3 ADVANCED_COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Month]"
+      answer_columns:
+      - name: Month
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Month
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 0977c34a-3531-4023-875a-849abec73d96
+  - id: Viz_21
+    answer:
+      name: "COLUMN Revenue by Customer Region (21, R3 GEO_AREA)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Customer Region]"
+      answer_columns:
+      - name: Customer Region
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Customer Region
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer Region
+        - Total Revenue
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: fc71ef33-3432-4bbb-b3c3-4206cfd63b94
+  - id: Viz_22
+    answer:
+      name: "LINE_COLUMN Quantity by Customer Nation (22, R3 ADVANCED_LINE_COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Discount] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Discount
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Quantity
+        - Total Discount
+        client_state: ""
+      chart:
+        type: LINE_COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 060b0e27-2472-4b09-b065-75f2c669cd66
+  - id: Viz_23
+    answer:
+      name: "COLUMN Discount by Ship Mode (23, R3 GEO_HEATMAP)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Ship Mode]"
+      answer_columns:
+      - name: Ship Mode
+      - name: Total Discount
+      table:
+        table_columns:
+        - column_id: Ship Mode
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Ship Mode
+        - Total Discount
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 9961a4bf-0dd3-4cab-a18c-46004a8fc73e
+  - id: Viz_24
+    answer:
+      name: "COLUMN Extended Price by Order Priority (24, R3 COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Order Priority]"
+      answer_columns:
+      - name: Order Priority
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Order Priority
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Order Priority
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 13dfd0d4-4e32-4e9c-9981-c3914b5b34b5
+  - id: Viz_25
+    answer:
+      name: "COLUMN Revenue by Market Segment (25, R3 GEO_HEATMAP)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Market Segment]"
+      answer_columns:
+      - name: Market Segment
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Market Segment
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Market Segment
+        - Total Revenue
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 835c14c2-4de7-4073-8a1d-2b0e10145d0b
+  - id: Viz_26
+    answer:
+      name: "AREA Quantity by Customer City (26, R3 AREA)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Discount] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Discount
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Quantity
+        - Total Discount
+        client_state: ""
+      chart:
+        type: AREA
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: aa7d7698-247a-4ac2-99f2-ccfe6b24c78e
+  - id: Viz_27
+    answer:
+      name: "PIE Discount by Ship Priority (27, R3 PIE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Ship Priority]"
+      answer_columns:
+      - name: Ship Priority
+      - name: Total Discount
+      table:
+        table_columns:
+        - column_id: Ship Priority
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Ship Priority
+        - Total Discount
+        client_state: ""
+      chart:
+        type: PIE
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: a006d092-1c8e-45bb-9a64-4660f7cb8752
+  - id: Viz_28
+    answer:
+      name: "FUNNEL Extended Price by Selling Season (28, R3 FUNNEL)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Selling Season]"
+      answer_columns:
+      - name: Selling Season
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Selling Season
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Selling Season
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: FUNNEL
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: d892f189-5b8c-4ff1-b3f1-a9eee0a95351
+  - id: Viz_29
+    answer:
+      name: "SCATTER Revenue by Year (29, R3 SCATTER)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Year] [Customer Nation]"
+      answer_columns:
+      - name: Customer Nation
+      - name: Total Revenue
+      - name: Year
+      table:
+        table_columns:
+        - column_id: Customer Nation
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        - column_id: Year
+          headline_aggregation: COUNT_DISTINCT
+        ordered_column_ids:
+        - Year
+        - Customer Nation
+        - Total Revenue
+        client_state: ""
+      chart:
+        type: SCATTER
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: a53b022d-0b92-4bc3-a698-df26961bf928
+  - id: Viz_30
+    answer:
+      name: "SPIDER_WEB Quantity by Month (30, R3 SPIDER_WEB)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Month]"
+      answer_columns:
+      - name: Month
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Month
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: SPIDER_WEB
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 930c1960-f689-45fb-a2ce-6685655f1719
+  - id: Viz_31
+    answer:
+      name: "COLUMN Discount by Customer Region (31, R3 GEO_BUBBLE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Customer Region]"
+      answer_columns:
+      - name: Customer Region
+      - name: Total Discount
+      table:
+        table_columns:
+        - column_id: Customer Region
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer Region
+        - Total Discount
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: d6e51ebf-1734-4c3a-8f1d-905924950b90
+  - id: Viz_32
+    answer:
+      name: "SCATTER Extended Price by Customer Nation (32, R3 ADVANCED_SCATTER)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Customer Nation] [Market Segment]"
+      answer_columns:
+      - name: Customer Nation
+      - name: Market Segment
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Customer Nation
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Market Segment
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer Nation
+        - Market Segment
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: SCATTER
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 470cffe7-6477-412e-ad7f-1996184d51b4
+  - id: Viz_33
+    answer:
+      name: "LINE Revenue by Ship Mode (33, R3 KPI)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Quantity] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Quantity
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Revenue
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: LINE
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 12354f57-77b9-4e9f-a59e-c3c7cca70f77
+  - id: Viz_34
+    answer:
+      name: "LINE Quantity by Order Priority (34, R3 LINE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Discount] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Discount
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Quantity
+        - Total Discount
+        client_state: ""
+      chart:
+        type: LINE
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 4d81f422-e5bf-48e4-9db0-b84505f39935
+  - id: Viz_35
+    answer:
+      name: "COLUMN Discount by Market Segment (35, R3 GEO_BUBBLE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Market Segment]"
+      answer_columns:
+      - name: Market Segment
+      - name: Total Discount
+      table:
+        table_columns:
+        - column_id: Market Segment
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Market Segment
+        - Total Discount
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 87c2b5a8-460b-4e7d-baa2-4d681149bcc6
+  - id: Viz_36
+    answer:
+      name: "COLUMN Extended Price by Customer City (36, R3 ADVANCED_CANDLESTICK)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Customer City]"
+      answer_columns:
+      - name: Customer City
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Customer City
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer City
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 8c1155d2-7e24-4a39-97af-71f86f5b96ad
+  - id: Viz_37
+    answer:
+      name: "LINE_COLUMN Revenue by Ship Priority (37, R3 LINE_COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Quantity] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Quantity
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Revenue
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: LINE_COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 0c58477f-eaf8-48a7-b517-7ca3f68178d9
+  - id: Viz_38
+    answer:
+      name: "TREEMAP Quantity by Selling Season (38, R3 TREEMAP)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Selling Season]"
+      answer_columns:
+      - name: Selling Season
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Selling Season
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Selling Season
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: TREEMAP
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: a67210af-4dee-4ab8-a406-009986b00c5d
+  - id: Viz_39
+    answer:
+      name: "COLUMN Discount by Year (39, R3 COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Year]"
+      answer_columns:
+      - name: Total Discount
+      - name: Year
+      table:
+        table_columns:
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        - column_id: Year
+          headline_aggregation: COUNT_DISTINCT
+        ordered_column_ids:
+        - Year
+        - Total Discount
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: eebf16ef-bf7b-492d-8336-0f166da612b1
+  - id: Viz_40
+    answer:
+      name: "HEATMAP Extended Price by Month (40, R3 HEATMAP)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Month] [Ship Mode]"
+      answer_columns:
+      - name: Month
+      - name: Ship Mode
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Month
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Ship Mode
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month
+        - Ship Mode
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: HEATMAP
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 46926695-1682-4438-964d-5d497e9c46fe
+  - id: Viz_41
+    answer:
+      name: "LINE_STACKED_COLUMN Revenue by Customer Region (41, R3 LINE_STACKED_COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Quantity] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Quantity
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Revenue
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: LINE_STACKED_COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 80c91398-3ab5-42fd-ad55-ce0e93934915
+  - id: Viz_42
+    answer:
+      name: "COLUMN Quantity by Customer Nation (42, R3 MUZE_STUDIO)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Customer Nation]"
+      answer_columns:
+      - name: Customer Nation
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Customer Nation
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer Nation
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 22e5b228-2f1b-4cfe-a225-bf8c33631de7
+  - id: Viz_43
+    answer:
+      name: "COLUMN Discount by Ship Mode (43, R3 GEO_AREA)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Ship Mode]"
+      answer_columns:
+      - name: Ship Mode
+      - name: Total Discount
+      table:
+        table_columns:
+        - column_id: Ship Mode
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Ship Mode
+        - Total Discount
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: ccb59ca2-0a29-4146-bae6-a2aaf511546e
+  - id: Viz_44
+    answer:
+      name: "COLUMN Extended Price by Order Priority (44, R3 COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Order Priority]"
+      answer_columns:
+      - name: Order Priority
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Order Priority
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Order Priority
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 57119788-d105-4824-a9d1-e5adeef91af4
+  - id: Viz_45
+    answer:
+      name: "STACKED_BAR Revenue by Market Segment (45, R3 ADVANCED_STACKED_BAR)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Market Segment] [Selling Season]"
+      answer_columns:
+      - name: Market Segment
+      - name: Selling Season
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Market Segment
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Selling Season
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Market Segment
+        - Selling Season
+        - Total Revenue
+        client_state: ""
+      chart:
+        type: STACKED_BAR
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 00cb714c-8bc0-4fa0-917e-83b588dfdc12
+  - id: Viz_46
+    answer:
+      name: "PIE Quantity by Customer City (46, R3 ADVANCED_DONUT)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Customer City]"
+      answer_columns:
+      - name: Customer City
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Customer City
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer City
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: PIE
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: a7b356a6-aeea-4de6-a190-9d9a46b89c12
+  - id: Viz_47
+    answer:
+      name: "COLUMN Discount by Ship Priority (47, R3 GEO_AREA)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Ship Priority]"
+      answer_columns:
+      - name: Ship Priority
+      - name: Total Discount
+      table:
+        table_columns:
+        - column_id: Ship Priority
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Ship Priority
+        - Total Discount
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 8d562d2e-5625-4c04-bd48-9ae11e89f4c0
+  - id: Viz_48
+    answer:
+      name: "COLUMN Extended Price by Selling Season (48, R3 COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Selling Season]"
+      answer_columns:
+      - name: Selling Season
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Selling Season
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Selling Season
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 5b13129d-606f-44f3-bf53-531946739a11
+  - id: Viz_49
+    answer:
+      name: "SCATTER Revenue by Year (49, R3 SCATTER)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Year] [Customer Nation]"
+      answer_columns:
+      - name: Customer Nation
+      - name: Total Revenue
+      - name: Year
+      table:
+        table_columns:
+        - column_id: Customer Nation
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        - column_id: Year
+          headline_aggregation: COUNT_DISTINCT
+        ordered_column_ids:
+        - Year
+        - Customer Nation
+        - Total Revenue
+        client_state: ""
+      chart:
+        type: SCATTER
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: d98558c6-9647-440f-b22a-66d683779022
+  - id: Viz_50
+    answer:
+      name: "AREA Quantity by Month (50, R3 ADVANCED_AREA)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Discount] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Discount
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Quantity
+        - Total Discount
+        client_state: ""
+      chart:
+        type: AREA
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 99753cfb-f2a3-4cb8-88e1-69a6cde4fec0
+  - id: Viz_51
+    answer:
+      name: "BAR Discount by Customer Region (51, R3 ADVANCED_BAR)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Customer Region]"
+      answer_columns:
+      - name: Customer Region
+      - name: Total Discount
+      table:
+        table_columns:
+        - column_id: Customer Region
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer Region
+        - Total Discount
+        client_state: ""
+      chart:
+        type: BAR
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: f665e709-ebe2-4c96-8fa2-ad4df8c3d5c9
+  - id: Viz_52
+    answer:
+      name: "PARETO Extended Price by Customer Nation (52, R3 ADVANCED_PARETO)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Customer Nation]"
+      answer_columns:
+      - name: Customer Nation
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Customer Nation
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer Nation
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: PARETO
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: b31a1a19-712b-4449-9c56-fb943b956197
+  - id: Viz_53
+    answer:
+      name: "LINE Revenue by Ship Mode (53, R3 KPI)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Quantity] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Quantity
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Revenue
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: LINE
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 584bc891-c2e9-4c49-a2e5-425b89b29528
+  - id: Viz_54
+    answer:
+      name: "STACKED_AREA Quantity by Order Priority (54, R3 STACKED_AREA)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Discount] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Discount
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Quantity
+        - Total Discount
+        client_state: ""
+      chart:
+        type: STACKED_AREA
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 687ecc90-a8f1-4b9e-b052-1fd97ee32c8a
+  - id: Viz_55
+    answer:
+      name: "HEATMAP Discount by Market Segment (55, R3 ADVANCED_HEATMAP)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Market Segment] [Selling Season]"
+      answer_columns:
+      - name: Market Segment
+      - name: Selling Season
+      - name: Total Discount
+      table:
+        table_columns:
+        - column_id: Market Segment
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Selling Season
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Market Segment
+        - Selling Season
+        - Total Discount
+        client_state: ""
+      chart:
+        type: HEATMAP
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 3c86d59d-654b-42b3-9e34-b2ea4e36d865
+  - id: Viz_56
+    answer:
+      name: "COLUMN Extended Price by Customer City (56, R3 COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Customer City]"
+      answer_columns:
+      - name: Customer City
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Customer City
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer City
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 3dcaada4-1fa9-49fd-9589-8981c92bc56d
+  - id: Viz_57
+    answer:
+      name: "LINE Revenue by Ship Priority (57, R3 LINE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Quantity] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Quantity
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Revenue
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: LINE
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 8ed0784c-3578-4a92-afae-aa4d8253e1c1
+  - id: Viz_58
+    answer:
+      name: "PIVOT_TABLE Quantity by Selling Season (58, R3 ADVANCED_PIVOT_TABLE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Selling Season] [Customer Region]"
+      answer_columns:
+      - name: Customer Region
+      - name: Selling Season
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Customer Region
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Selling Season
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Selling Season
+        - Customer Region
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: PIVOT_TABLE
+        client_state: ""
+      display_mode: TABLE_MODE
+    viz_guid: 2d8466bb-5825-46d5-a704-6cd0658847b3
+  - id: Viz_59
+    answer:
+      name: "COLUMN Discount by Year (59, R3 GEO_HEATMAP)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Year]"
+      answer_columns:
+      - name: Total Discount
+      - name: Year
+      table:
+        table_columns:
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        - column_id: Year
+          headline_aggregation: COUNT_DISTINCT
+        ordered_column_ids:
+        - Year
+        - Total Discount
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 1c865061-8720-47b2-af3f-7a31df2c2c73
+  - id: Viz_60
+    answer:
+      name: "SANKEY Extended Price by Month (60, R3 SANKEY)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Month] [Ship Mode]"
+      answer_columns:
+      - name: Month
+      - name: Ship Mode
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Month
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Ship Mode
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month
+        - Ship Mode
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: SANKEY
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: e5d062f6-4088-47f6-9a0e-5a0fc33ab2ba
+  - id: Viz_61
+    answer:
+      name: "PIE Revenue by Customer Region (61, R3 PIE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Customer Region]"
+      answer_columns:
+      - name: Customer Region
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Customer Region
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer Region
+        - Total Revenue
+        client_state: ""
+      chart:
+        type: PIE
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 8f1e5e3f-797e-468c-a6d8-8f82ea4b2b4a
+  - id: Viz_62
+    answer:
+      name: "STACKED_COLUMN Quantity by Customer Nation (62, R3 STACKED_COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Customer Nation] [Market Segment]"
+      answer_columns:
+      - name: Customer Nation
+      - name: Market Segment
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Customer Nation
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Market Segment
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer Nation
+        - Market Segment
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: STACKED_COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 339ea000-89c2-4605-a3b9-959c401cff98
+  - id: Viz_63
+    answer:
+      name: "STACKED_COLUMN Discount by Ship Mode (63, R3 STACKED_COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Ship Mode] [Customer City]"
+      answer_columns:
+      - name: Customer City
+      - name: Ship Mode
+      - name: Total Discount
+      table:
+        table_columns:
+        - column_id: Customer City
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Ship Mode
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Ship Mode
+        - Customer City
+        - Total Discount
+        client_state: ""
+      chart:
+        type: STACKED_COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 3ec1eab7-4703-4292-bff3-0e9b615c254a
+  - id: Viz_64
+    answer:
+      name: "COLUMN Extended Price by Order Priority (64, R3 COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Order Priority]"
+      answer_columns:
+      - name: Order Priority
+      - name: Total Extended Price
+      table:
+        table_columns:
+        - column_id: Order Priority
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Order Priority
+        - Total Extended Price
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: ad9b87e8-1382-45bc-9f07-eaf376261692
+  - id: Viz_65
+    answer:
+      name: "STACKED_COLUMN Revenue by Market Segment (65, R3 ADVANCED_STACKED_COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Market Segment] [Selling Season]"
+      answer_columns:
+      - name: Market Segment
+      - name: Selling Season
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Market Segment
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Selling Season
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Market Segment
+        - Selling Season
+        - Total Revenue
+        client_state: ""
+      chart:
+        type: STACKED_COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: c91b8108-1860-42de-bb5e-3f47ec61794e
+  - id: Viz_66
+    answer:
+      name: "WATERFALL Quantity by Customer City (66, R3 WATERFALL)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Customer City]"
+      answer_columns:
+      - name: Customer City
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Customer City
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer City
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: WATERFALL
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: e0bae941-1c12-4ed0-b829-aa41ea354dcf
+  - id: Viz_67
+    answer:
+      name: "COLUMN Discount by Ship Priority (67, R3 COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Ship Priority]"
+      answer_columns:
+      - name: Ship Priority
+      - name: Total Discount
+      table:
+        table_columns:
+        - column_id: Ship Priority
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Ship Priority
+        - Total Discount
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 62f9f173-6369-4219-8710-a739e9ddbef7
+  - id: Viz_68
+    answer:
+      name: "LINE Extended Price by Selling Season (68, R3 LINE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Revenue] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Extended Price
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Extended Price
+        - Total Revenue
+        client_state: ""
+      chart:
+        type: LINE
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 1f04e2d1-b98e-40dd-b221-b6b5b5ba6540
+  - id: Viz_69
+    answer:
+      name: "PIVOT_TABLE Revenue by Year (69, R3 ADVANCED_PIVOT_TABLE)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Revenue] [Year] [Customer Nation]"
+      answer_columns:
+      - name: Customer Nation
+      - name: Total Revenue
+      - name: Year
+      table:
+        table_columns:
+        - column_id: Customer Nation
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        - column_id: Year
+          headline_aggregation: COUNT_DISTINCT
+        ordered_column_ids:
+        - Year
+        - Customer Nation
+        - Total Revenue
+        client_state: ""
+      chart:
+        type: PIVOT_TABLE
+        client_state: ""
+      display_mode: TABLE_MODE
+    viz_guid: cd1e45c6-89f2-4fd6-aab5-ecaaf0511c27
+  - id: Viz_70
+    answer:
+      name: "FUNNEL Quantity by Month (70, R3 ADVANCED_FUNNEL)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Quantity] [Month]"
+      answer_columns:
+      - name: Month
+      - name: Total Quantity
+      table:
+        table_columns:
+        - column_id: Month
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Quantity
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month
+        - Total Quantity
+        client_state: ""
+      chart:
+        type: FUNNEL
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: cc7ad899-8aca-4009-8613-a130fdd0cd24
+  - id: Viz_71
+    answer:
+      name: "COLUMN Discount by Customer Region (71, R3 MUZE_STUDIO)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Discount] [Customer Region]"
+      answer_columns:
+      - name: Customer Region
+      - name: Total Discount
+      table:
+        table_columns:
+        - column_id: Customer Region
+          headline_aggregation: COUNT_DISTINCT
+        - column_id: Total Discount
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Customer Region
+        - Total Discount
+        client_state: ""
+      chart:
+        type: COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 215d9847-ee08-4eaa-a346-f2ba36fed80e
+  - id: Viz_72
+    answer:
+      name: "LINE_STACKED_COLUMN Extended Price by Customer Nation (72, R3 ADVANCED_LINE_STACKED_COLUMN)"
+      tables:
+      - id: TPCH WS
+        name: TPCH WS
+        fqn: eed411a1-2cdc-4c3e-8f2e-c1a54f636a64
+      search_query: "[Extended Price] [Revenue] [Commit Date].monthly"
+      answer_columns:
+      - name: Month(Commit Date)
+      - name: Total Extended Price
+      - name: Total Revenue
+      table:
+        table_columns:
+        - column_id: Month(Commit Date)
+          headline_aggregation: MIN-MAX
+        - column_id: Total Extended Price
+          headline_aggregation: SUM
+        - column_id: Total Revenue
+          headline_aggregation: SUM
+        ordered_column_ids:
+        - Month(Commit Date)
+        - Total Extended Price
+        - Total Revenue
+        client_state: ""
+      chart:
+        type: LINE_STACKED_COLUMN
+        client_state: ""
+      display_mode: CHART_MODE
+    viz_guid: 60d48e6d-04d7-4835-bfbb-0f9b45183b50
+  filters:
+  - column:
+    - Commit Date
+    is_mandatory: false
+    date_filter:
+      type: EXACT_DATE_RANGE
+      oper: between
+      date_range:
+        start_date: 01/01/1992
+        end_date: 12/31/1998
+    display_name: ""
+  - column:
+    - Customer Region
+    oper: in
+    values:
+    - asia
+    - europe
+    - america
+    - africa
+    - middle east
+    is_mandatory: false
+    is_single_value: false
+    display_name: ""
+  - column:
+    - Ship Mode
+    oper: not in
+    values:
+    - fob
+    is_mandatory: false
+    is_single_value: false
+    display_name: ""
+  - column:
+    - Quantity
+    oper: '>'
+    values:
+    - "0"
+    is_mandatory: false
+    is_single_value: false
+    display_name: ""
+  layout:
+    tabs:
+    - name: Overview & KPIs
+      description: ""
+      tiles:
+      - visualization_id: Viz_1
+        x: 0
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_2
+        x: 3
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_3
+        x: 6
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_4
+        x: 9
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_5
+        x: 0
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_6
+        x: 3
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_7
+        x: 6
+        "y": 5
+        height: 5
+        width: 3
+      id: 185a954a-7f64-43ea-a43d-2107f27cb825
+    - name: Column & Bar
+      description: ""
+      tiles:
+      - visualization_id: Viz_8
+        x: 0
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_9
+        x: 3
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_10
+        x: 6
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_11
+        x: 9
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_12
+        x: 0
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_13
+        x: 3
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_14
+        x: 6
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_15
+        x: 9
+        "y": 5
+        height: 5
+        width: 3
+      id: d245e288-5c2d-4adc-a980-b85b51d21190
+    - name: Line & Area
+      description: ""
+      tiles:
+      - visualization_id: Viz_16
+        x: 0
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_17
+        x: 3
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_18
+        x: 6
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_19
+        x: 9
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_20
+        x: 0
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_21
+        x: 3
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_22
+        x: 6
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_23
+        x: 9
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_24
+        x: 0
+        "y": 10
+        height: 5
+        width: 3
+      - visualization_id: Viz_25
+        x: 3
+        "y": 10
+        height: 5
+        width: 3
+      id: 450d5545-55f9-423e-93b5-753a37f69b85
+    - name: Part to Whole
+      description: ""
+      tiles:
+      - visualization_id: Viz_26
+        x: 0
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_27
+        x: 3
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_28
+        x: 6
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_29
+        x: 9
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_30
+        x: 0
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_31
+        x: 3
+        "y": 5
+        height: 5
+        width: 3
+      id: 11a3e585-429d-4d8c-9129-4dfc43dd6421
+    - name: Distribution & Flow
+      description: ""
+      tiles:
+      - visualization_id: Viz_32
+        x: 0
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_33
+        x: 3
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_34
+        x: 6
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_35
+        x: 9
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_36
+        x: 0
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_37
+        x: 3
+        "y": 5
+        height: 5
+        width: 3
+      id: a7f7ab42-1e8d-4710-a4ab-5fccb9d791c6
+    - name: Tables & Pivots
+      description: ""
+      tiles:
+      - visualization_id: Viz_38
+        x: 0
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_39
+        x: 3
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_40
+        x: 6
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_41
+        x: 9
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_42
+        x: 0
+        "y": 5
+        height: 5
+        width: 3
+      id: 470a3d2b-812a-4f68-9e9e-e6a89226ab77
+    - name: Geo
+      description: ""
+      tiles:
+      - visualization_id: Viz_43
+        x: 0
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_44
+        x: 3
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_45
+        x: 6
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_46
+        x: 9
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_47
+        x: 0
+        "y": 5
+        height: 5
+        width: 3
+      id: ebaca09b-1f65-482e-9678-26c314fe2b29
+    - name: Advanced Charts
+      description: ""
+      tiles:
+      - visualization_id: Viz_48
+        x: 0
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_49
+        x: 3
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_50
+        x: 6
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_51
+        x: 9
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_52
+        x: 0
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_53
+        x: 3
+        "y": 5
+        height: 5
+        width: 3
+      id: 2c656d37-e908-49c5-aab3-2893631b3f4a
+    - name: Search Keywords & Formulas
+      description: ""
+      tiles:
+      - visualization_id: Viz_54
+        x: 0
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_55
+        x: 3
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_56
+        x: 6
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_57
+        x: 9
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_58
+        x: 0
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_59
+        x: 3
+        "y": 5
+        height: 5
+        width: 3
+      id: 3fb38212-ec1b-477a-a87f-fd6484536f7a
+    - name: More Chart Types
+      description: ""
+      tiles:
+      - visualization_id: Viz_60
+        x: 0
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_61
+        x: 3
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_62
+        x: 6
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_63
+        x: 9
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_64
+        x: 0
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_65
+        x: 3
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_66
+        x: 6
+        "y": 5
+        height: 5
+        width: 3
+      - visualization_id: Viz_67
+        x: 9
+        "y": 5
+        height: 5
+        width: 3
+      id: 436887f1-4eac-4d7c-acf3-e314e87283b3
+    - name: Grouped Vizs
+      description: ""
+      tiles:
+      - visualization_id: Viz_68
+        x: 0
+        "y": 0
+        height: 5
+        width: 3
+      id: 8241ac7a-0d31-4f27-831f-c23c7cfcb4e4
+    - name: Muze Studio
+      description: ""
+      tiles:
+      - visualization_id: Viz_69
+        x: 0
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_70
+        x: 3
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_71
+        x: 6
+        "y": 0
+        height: 5
+        width: 3
+      - visualization_id: Viz_72
+        x: 9
+        "y": 0
+        height: 5
+        width: 3
+      id: 775a6393-8f58-4299-baaa-5d3d14825b70
+  ordered_chips:
+  - name: Commit Date
+    type: FILTER
+  - name: Customer Region
+    type: FILTER
+  - name: Ship Mode
+    type: FILTER
+  - name: Quantity
+    type: FILTER
