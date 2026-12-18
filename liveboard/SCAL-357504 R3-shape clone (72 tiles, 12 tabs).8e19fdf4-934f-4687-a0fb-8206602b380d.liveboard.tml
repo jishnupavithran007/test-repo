@@ -1,7 +1,7 @@
 guid: 8e19fdf4-934f-4687-a0fb-8206602b380d
 liveboard:
   name: "SCAL-357504 R3-shape clone (72 tiles, 12 tabs)"
-  description: pv vcs test 2 - SCAL-357342 repro
+  description: pv vcs test 3 - admin save after guest3 UI view
   visualizations:
   - id: Viz_1
     answer:
@@ -2556,6 +2556,49 @@ liveboard:
     author:
       username: guest1
       user_email: guest1@thoughtspot.com
+  - view_guid: 36c0ef70-ddb4-4201-8d15-66e396375815
+    obj_id: guest3_viewer_private_qty3-36c0ef70
+    name: guest3_viewer_private_qty3
+    view_filters:
+    - column:
+      - Commit Date
+      date_filter:
+        type: EXACT_DATE_RANGE
+        oper: between
+        date_range:
+          start_date: 01/01/1992
+          end_date: 12/31/1998
+      applicability:
+        level: LIVEBOARD
+    - column:
+      - Customer Region
+      oper: in
+      values:
+      - asia
+      - europe
+      - america
+      - africa
+      - middle east
+      applicability:
+        level: LIVEBOARD
+    - column:
+      - Ship Mode
+      oper: not in
+      values:
+      - fob
+      applicability:
+        level: LIVEBOARD
+    - column:
+      - Quantity
+      oper: '>'
+      values:
+      - "3"
+      applicability:
+        level: LIVEBOARD
+    is_public: false
+    author:
+      username: guest3
+      user_email: guest3@thoughtspot.com
   - view_guid: 2783a508-43d8-4ebc-b618-c05539ead695
     obj_id: pvtest_admin_private-2783a508
     name: pvtest_admin_private
