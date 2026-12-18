@@ -1,7 +1,7 @@
 guid: 8e19fdf4-934f-4687-a0fb-8206602b380d
 liveboard:
   name: "SCAL-357504 R3-shape clone (72 tiles, 12 tabs)"
-  description: pv vcs test
+  description: pv vcs test 2 - SCAL-357342 repro
   visualizations:
   - id: Viz_1
     answer:
@@ -2592,7 +2592,7 @@ liveboard:
       - Quantity
       oper: '>'
       values:
-      - "5"
+      - "7"
       applicability:
         level: LIVEBOARD
     is_public: false
